@@ -1,0 +1,21 @@
+body{
+  background-color: gray;    
+}
+a{
+    display: inline-block;
+    padding: 18px 20px;
+    background-color: azure;
+    color: brown;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+h1{
+  display: inline-block;
+  padding: 18px 20px;
+  background-color: bisque;
+  color: blueviolet;
+  text-decoration: none;
+  border-radius: 18px;
+  margin-top: 10px;
+}
